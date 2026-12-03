@@ -7,6 +7,8 @@ name = "plugin-platform-codex-cli"
 version = "0.1.1"  # the plugin's own release (CHANGELOG.md); the app shows it on the Plugins view
 description = "Codex CLI for Liminal: OpenAI's open-source agent, pinned, started against a local model server."
 readme = "README.md"
+# licence: 0BSD (LICENSE; what it and the software it uses ask, LICENSE.md). Not declared here as
+# license = "0BSD" (PEP 639) yet: that needs setuptools >= 77, and this build asks for setuptools>=68
 requires-python = ">=3.11"
 # the library it plugs into: liminal-libs 1.66.0's harness base (machines/ai.py and machines/harness.py: the install's
 # job, Use…, Open… and Command…, Liminal's MCP for a harness, its values checked, no pair of Liminal's in what it
