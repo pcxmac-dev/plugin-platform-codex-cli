@@ -33,7 +33,7 @@ These are installed by pip beside this package. None of them is included in this
 - OpenAI's own hosted service, which Codex can use: paid, under OpenAI's terms. The plugin never configures it; Codex is pointed at a local model server.
 - Codex fetches `announcement_tip.toml` from raw.githubusercontent.com at every start (not a licence matter).
 
-The model it talks to is served by a model-server plugin (Ollama, llama.cpp, vLLM, LMDeploy). Model weights carry their own licences, and some (Llama, Gemma, Qwen) restrict use: see that plugin's LICENSE.md and the model's own card.
+The model it talks to is served by a model-server plugin (Ollama, llama.cpp, vLLM, LMDeploy). Model weights carry their own licences, and some (Llama, Gemma, older Qwen releases) restrict use: see that plugin's LICENSE.md and the model's own card.
 
 None of this is shipped by Liminal. You install it, or the plugin installs it on your machine when you ask, and you accept its licence or terms. Liminal runs it as a separate program or talks to it through its API; nothing of it is copied into this repository or linked into its code. So its licence puts no requirement on this repository's code. It binds whoever installs, runs or redistributes that software.
 
