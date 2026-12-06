@@ -21,20 +21,31 @@ None. The files under `tests/data/` are Liminal's own (the config the plugin wri
 
 ## Dependencies (installed, not included)
 
-- **liminal-libs** (`liminal-libs>=1.99.0`): Liminal's own library (pcxmac-dev/liminal-libs). It is 0BSD under the same decision (D21) as this repository. Its own bundled parts and dependencies are listed in its LICENSE.md.
+- **liminal-libs** (`liminal-libs>=1.99.0`): Liminal's own library (pcxmac-dev/liminal-libs). It is 0BSD under the same
+  decision (D21) as this repository. Its own bundled parts and dependencies are listed in its LICENSE.md.
 - **pytest** (the `dev` extra, for the tests only; not needed to run the plugin): MIT.
 
-These are installed by pip beside this package. None of them is included in this repository. They are notice-only: if you redistribute one, keep its licence notice with it.
+These are installed by pip beside this package. None of them is included in this repository. They are notice-only: if
+you redistribute one, keep its licence notice with it.
 
 ## Software and services it drives
 
-- **Codex CLI** 0.170.0 (OpenAI): Apache-2.0. Downloaded from github.com/openai/codex's releases on your machine, checked against its pinned sum, and run as a child process.
-- Helpers inside its package, not opened here: **bubblewrap** (`bwrap`, on Linux; LGPL-2.0-or-later upstream), **ripgrep** (`rg`; Unlicense OR MIT upstream), `codex-command-runner.exe` on Windows (UNKNOWN, to check). Whatever their licences ask falls on OpenAI's package, which Liminal does not redistribute.
-- OpenAI's own hosted service, which Codex can use: paid, under OpenAI's terms. The plugin never configures it; Codex is pointed at a local model server.
+- **Codex CLI** 0.170.0 (OpenAI): Apache-2.0. Downloaded from github.com/openai/codex's releases on your machine,
+  checked against its pinned sum, and run as a child process.
+- Helpers inside its package, not opened here: **bubblewrap** (`bwrap`, on Linux; LGPL-2.0-or-later upstream),
+  **ripgrep** (`rg`; Unlicense OR MIT upstream), `codex-command-runner.exe` on Windows (UNKNOWN, to check). Whatever
+  their licences ask falls on OpenAI's package, which Liminal does not redistribute.
+- OpenAI's own hosted service, which Codex can use: paid, under OpenAI's terms. The plugin never configures it; Codex is
+  pointed at a local model server.
 - Codex fetches `announcement_tip.toml` from raw.githubusercontent.com at every start (not a licence matter).
 
-The model it talks to is served by a model-server plugin (Ollama, llama.cpp, vLLM, LMDeploy). Model weights carry their own licences, and some (Llama, Gemma, older Qwen releases) restrict use: see that plugin's LICENSE.md and the model's own card.
+The model it talks to is served by a model-server plugin (Ollama, llama.cpp, vLLM, LMDeploy). Model weights carry their
+own licences, and some (Llama, Gemma, older Qwen releases) restrict use: see that plugin's LICENSE.md and the model's
+own card.
 
-None of this is shipped by Liminal. You install it, or the plugin installs it on your machine when you ask, and you accept its licence or terms. Liminal runs it as a separate program or talks to it through its API; nothing of it is copied into this repository or linked into its code. So its licence puts no requirement on this repository's code. It binds whoever installs, runs or redistributes that software.
+None of this is shipped by Liminal. You install it, or the plugin installs it on your machine when you ask, and you
+accept its licence or terms. Liminal runs it as a separate program or talks to it through its API; nothing of it is
+copied into this repository or linked into its code. So its licence puts no requirement on this repository's code. It
+binds whoever installs, runs or redistributes that software.
 
 Liminal's master licence summary: https://github.com/pcxmac-dev/liminal/blob/main/LICENSES.md
